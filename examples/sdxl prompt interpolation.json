@@ -1,0 +1,978 @@
+{
+  "id": "0e304eed-1221-47c5-9ae9-03abb233afb3",
+  "revision": 0,
+  "last_node_id": 31,
+  "last_link_id": 65,
+  "nodes": [
+    {
+      "id": 3,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -94.78025371165143,
+        379.746019579677
+      ],
+      "size": [
+        403.23875752328775,
+        125.84052024109235
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 56
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            2,
+            5,
+            24
+          ]
+        }
+      ],
+      "widgets_values": [
+        "close-up a cat staring at the camera in an empty white room, photorealistic"
+      ],
+      "widgets_values_named": {
+        "text": "close-up a cat staring at the camera in an empty white room, photorealistic"
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 6,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        105.21974628834802,
+        879.7460195796779
+      ],
+      "size": [
+        204.1666717529297,
+        26
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            6,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "KSampler",
+      "pos": [
+        545.9427478795732,
+        326.971694659943
+      ],
+      "size": [
+        300,
+        570
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 4,
+      "properties": {
+        "Node name for S&R": "KSampler",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.64",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 54
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 44
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 5
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 6
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 64
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        72966751269116,
+        "randomize",
+        8,
+        1,
+        "res_multistep",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 72966751269116,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "res_multistep",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 11,
+      "type": "CLIPTextEncode",
+      "pos": [
+        -84.5048094595965,
+        649.6756125659804
+      ],
+      "size": [
+        403.23875752328775,
+        125.84052024109235
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode",
+        "cnr_id": "comfy-core",
+        "ver": "0.3.73",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 57
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            25
+          ]
+        }
+      ],
+      "widgets_values": [
+        "close-up of a gorilla staring at the camera in an empty white rom, photorealistic "
+      ],
+      "widgets_values_named": {
+        "text": "close-up of a gorilla staring at the camera in an empty white rom, photorealistic "
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 14,
+      "type": "PrimitiveInt",
+      "pos": [
+        -326.8216696020611,
+        1019.8297755906445
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            60
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 1024,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 15,
+      "type": "PrimitiveInt",
+      "pos": [
+        -308.86663950891017,
+        1198.6430960070848
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            62
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 1024,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 19,
+      "type": "PromptInterpolationBatch",
+      "pos": [
+        1994.8462246324036,
+        621.2992857218285
+      ],
+      "size": [
+        276.29999389648435,
+        194
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PromptInterpolationBatch"
+      },
+      "inputs": [
+        {
+          "name": "conditioning_a",
+          "type": "CONDITIONING",
+          "link": 24
+        },
+        {
+          "name": "conditioning_b",
+          "type": "CONDITIONING",
+          "link": 25
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "link": 65
+        }
+      ],
+      "outputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "links": [
+            27
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            29
+          ]
+        }
+      ],
+      "widgets_values": [
+        16,
+        "ease_in_out",
+        0.45,
+        0.55,
+        true
+      ],
+      "widgets_values_named": {
+        "frames": 16,
+        "curve": "ease_in_out",
+        "t_start": 0.45,
+        "t_end": 0.55,
+        "same_noise": true
+      }
+    },
+    {
+      "id": 20,
+      "type": "KSampler",
+      "pos": [
+        2420.4566089557784,
+        534.299874527625
+      ],
+      "size": [
+        270,
+        262
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 63
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 45
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 27
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 28
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 29
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            33
+          ]
+        }
+      ],
+      "widgets_values": [
+        263338111006218,
+        "randomize",
+        8,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 263338111006218,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 21,
+      "type": "VAEDecode",
+      "pos": [
+        2915.6064455453725,
+        541.5732479851591
+      ],
+      "size": [
+        140,
+        46
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 33
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 58
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            30,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "ImageBatchPingPong",
+      "pos": [
+        3155.6064455453725,
+        541.5732479851591
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ImageBatchPingPong"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "widgets_values": [
+        true
+      ],
+      "widgets_values_named": {
+        "enabled": true
+      }
+    },
+    {
+      "id": 23,
+      "type": "SaveImage",
+      "pos": [
+        3155.6064455453725,
+        729.5732479851591
+      ],
+      "size": [
+        270,
+        270
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 31
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "zimage_interp_frame"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "zimage_interp_frame"
+      }
+    },
+    {
+      "id": 24,
+      "type": "SaveAnimatedWEBP",
+      "pos": [
+        3525.6064455453725,
+        541.5732479851591
+      ],
+      "size": [
+        270,
+        196
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "zimage_interp",
+        8,
+        false,
+        90,
+        "default"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "zimage_interp",
+        "fps": 8,
+        "lossless": false,
+        "quality": 90,
+        "method": "default"
+      }
+    },
+    {
+      "id": 27,
+      "type": "SeedNode",
+      "pos": [
+        390.079517606714,
+        98.14719472487894
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SeedNode"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "links": [
+            44,
+            45
+          ]
+        }
+      ],
+      "widgets_values": [
+        997579929613048,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "seed": 997579929613048,
+        "control_after_generate": "fixed"
+      }
+    },
+    {
+      "id": 29,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        -434.48250914832846,
+        505.9832004292294
+      ],
+      "size": [
+        270,
+        98
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            54,
+            63
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            56,
+            57
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            58
+          ]
+        }
+      ],
+      "widgets_values": [
+        "artUniverse_sdxlV60.safetensors"
+      ],
+      "widgets_values_named": {
+        "ckpt_name": "artUniverse_sdxlV60.safetensors"
+      }
+    },
+    {
+      "id": 30,
+      "type": "EmptyLatentImage",
+      "pos": [
+        203.5688732093699,
+        1135.4588101556983
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 60
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 62
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            64,
+            65
+          ]
+        }
+      ],
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ],
+      "widgets_values_named": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1
+      }
+    }
+  ],
+  "links": [
+    [
+      2,
+      3,
+      0,
+      6,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      24,
+      3,
+      0,
+      19,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      25,
+      11,
+      0,
+      19,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      30,
+      21,
+      0,
+      22,
+      0,
+      "IMAGE"
+    ],
+    [
+      31,
+      21,
+      0,
+      23,
+      0,
+      "IMAGE"
+    ],
+    [
+      32,
+      22,
+      0,
+      24,
+      0,
+      "IMAGE"
+    ],
+    [
+      33,
+      20,
+      0,
+      21,
+      0,
+      "LATENT"
+    ],
+    [
+      54,
+      29,
+      0,
+      8,
+      0,
+      "MODEL"
+    ],
+    [
+      58,
+      29,
+      2,
+      21,
+      1,
+      "VAE"
+    ],
+    [
+      60,
+      14,
+      0,
+      30,
+      0,
+      "INT"
+    ],
+    [
+      62,
+      15,
+      0,
+      30,
+      1,
+      "INT"
+    ],
+    [
+      63,
+      29,
+      0,
+      20,
+      0,
+      "MODEL"
+    ],
+    [
+      65,
+      30,
+      0,
+      19,
+      2,
+      "LATENT"
+    ],
+    [
+      56,
+      29,
+      1,
+      3,
+      0,
+      "CLIP"
+    ],
+    [
+      5,
+      3,
+      0,
+      8,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      6,
+      6,
+      0,
+      8,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      64,
+      30,
+      0,
+      8,
+      4,
+      "LATENT"
+    ],
+    [
+      44,
+      27,
+      0,
+      8,
+      1,
+      "INT"
+    ],
+    [
+      57,
+      29,
+      1,
+      11,
+      0,
+      "CLIP"
+    ],
+    [
+      27,
+      19,
+      0,
+      20,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      28,
+      6,
+      0,
+      20,
+      3,
+      "CONDITIONING"
+    ],
+    [
+      29,
+      19,
+      1,
+      20,
+      4,
+      "LATENT"
+    ],
+    [
+      45,
+      27,
+      0,
+      20,
+      1,
+      "INT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Step 2 - Prompt",
+      "bounding": [
+        -114.78025371165148,
+        299.74601957967684,
+        440,
+        630
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Step 1 - Load models",
+      "bounding": [
+        -482.2820307198714,
+        268.4380301878961,
+        300,
+        640
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.2100000000000002,
+      "offset": [
+        -1397.0478725844387,
+        -512.8736606667771
+      ]
+    },
+    "frontendVersion": "1.61.16"
+  },
+  "version": 0.4
+}
